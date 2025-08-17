@@ -1,0 +1,3 @@
+access_time,number_of_lines,error_lines,errors
+2025-08-17 23:33:11,4,2,"2025-08-15 12:01:02 ERROR Database connection failed
+2025-08-15 12:03:04 ERROR File not found"

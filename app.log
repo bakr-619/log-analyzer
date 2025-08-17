@@ -1,0 +1,4 @@
+2025-08-15 12:00:01 INFO Starting application
+2025-08-15 12:01:02 ERROR Database connection failed
+2025-08-15 12:02:03 INFO Processing request
+2025-08-15 12:03:04 ERROR File not found
