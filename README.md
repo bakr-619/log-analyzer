@@ -1,6 +1,8 @@
 # 🚀 Log File Analyzer
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
 
-A modular Python script to analyze log files (`app.log`, `web.log`, `mysql.log`) and generate professional CSV reports (`<timestamp>log_report<file>.csv`). Built by **Abu Bakkar**, a Cloud Engineer with 1 year in Python/Django and 6 months in AWS, Ansible, Terraform, and Docker basics, this project showcases automation skills from hotel/finance DevOps tasks. 🌟
+A modular Python script to analyze log files (`app.log`, `web.log`, `mysql.log`) and generate professional CSV reports (`<timestamp>log_report<file>.csv`). Built by **Abu Bakkar**
 
 ## 🎯 Features
 - Analyzes log files for total lines and error lines (marked by "ERROR" or "error").
@@ -14,6 +16,6 @@ A modular Python script to analyze log files (`app.log`, `web.log`, `mysql.log`)
 
 ### Installation
 1. Clone repo:
-   ```bash
-   git clone https://github.com/[bakr-619]/log-analyzer.git
-   cd log-analyzer
+   ```bash
+   git clone [https://github.com/](https://github.com/)[bakr-619]/log-analyzer.git
+   cd log-analyzer
