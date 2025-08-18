@@ -2,7 +2,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
 
-A modular Python script to analyze log files (`app.log`, `web.log`, `mysql.log`) and generate professional CSV reports (`<timestamp>log_report<file>.csv`). Built by **Abu Bakkar**
+A modular Python script to analyze log files (`app.log`, `web.log`, `mysql.log`) and generate professional CSV reports (`<timestamp>log_report<file>.csv`). 
 
 ## 🎯 Features
 - Analyzes log files for total lines and error lines (marked by "ERROR" or "error").
